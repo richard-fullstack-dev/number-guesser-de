@@ -1,10 +1,11 @@
 svg, p, input, button {
-  max-width: 300px;
+  max-width: 380px;
   text-align: center;
   margin-left: auto;
   margin-right: auto;
 }
 .badTip1, .badTip2, .goodTip{
+    max-width: 500px;
     border-radius: 20px;
 }
 .badTip1{
@@ -24,4 +25,8 @@ button, h2{
 }
 button{
     margin: 10px;
+}
+p{
+    margin-top: 0px;
+    margin-bottom: 1rem;
 }
