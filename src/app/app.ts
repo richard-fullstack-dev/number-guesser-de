@@ -23,13 +23,13 @@ export class App {
    
     let tipNumber = parseInt(this.tip)
     if(this.generatedNumber == tipNumber){
-      this.guesses.push( new GameItem(tipNumber, "Sikerült!"))
+      this.guesses.push( new GameItem(tipNumber, "Geschafft!"))
       this.endOfGame = true
     }
     else if(this.generatedNumber > tipNumber){
-      this.guesses.push(new GameItem(tipNumber, "Nagyobbra gondoltam!"))
+      this.guesses.push(new GameItem(tipNumber, "Ich habe an eine größere Zahl gedacht!"))
     }
-    else{this.guesses.push(new GameItem(tipNumber, "Kisebbre gondoltam!"))}
+    else{this.guesses.push(new GameItem(tipNumber, "Ich habe an eine kleinere Zahl gedacht!"))}
     this.tip = "";
   }
 }
