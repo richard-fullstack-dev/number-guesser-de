@@ -1,38 +1,49 @@
-# Angular Number Guesser (DE-Version)
+# Angular Number Guesser
 
-Eine interaktive Angular-Anwendung, bei der der Benutzer eine zufällige Zahl erraten muss.  
-Nach jedem Versuch gibt die App sofortiges Feedback und zeigt am Ende die gesamte Tipp-Historie an.
+Ein kleines Zahlenrate-Spiel mit Angular. Die App denkt sich eine Zahl aus. Du rätst, und die App sagt dir, ob deine Zahl zu klein oder zu groß ist.
 
-## 🔗 Live Demo
+Das Projekt ist eine Übung aus meiner Frontend-Ausbildung.
+Mehr über mich und meine anderen Projekte: [Mein GitHub-Profil](https://github.com/richard-fullstack-dev)
+
+## Live-Demo
+
 https://richardnumberguesser.netlify.app
 
-## 🖼️ Screenshot
+## Screenshot
+
 ![Spieloberfläche](Number_guesser_app.jpg)
 
-## 🔍 Funktionen
-- Zufällige Zahl zwischen 1 und 50  
-- Sofortiges Feedback: *zu hoch*, *zu niedrig* oder *richtig*  
-- Anzeige der gesamten Tipp-Historie  
-- Zähler für die Anzahl der Versuche  
-- Möglichkeit, das Spiel neu zu starten  
-- Klare, komponentenbasierte Angular-Benutzeroberfläche  
+## Wie es funktioniert
 
-## 🛠️ Verwendete Technologien
-- Angular  
-- TypeScript  
-- HTML & CSS  
-- Bootstrap  
+- Die App wählt eine zufällige Zahl zwischen 0 und 50.
+- Du gibst einen Tipp ein und drückst Enter oder den Button.
+- Nach jedem Tipp bekommst du einen Hinweis: Die gesuchte Zahl ist größer oder kleiner.
+- Alle Tipps stehen in einer Liste, in verschiedenen Farben.
+- Bei einem richtigen Tipp zeigt die App, nach wie vielen Versuchen du es geschafft hast.
 
-## 🚀 Installation & Start
+## Technologien
 
-1. Repository klonen  
-2. Abhängigkeiten installieren  
-3. Entwicklungsserver starten
+- Angular 21 mit NgModule
+- TypeScript
+- HTML und CSS
+- Bootstrap 5
+
+## Technische Details
+
+- Jeder Tipp ist ein Objekt der Klasse `GameItem` mit dem Tipp und dem Hinweis.
+- Die Tipp-Liste wird in einem Array gespeichert und mit `*ngFor` angezeigt.
+- Mit `*ngIf` wechselt die Ansicht zwischen Eingabe und Ergebnis.
+- Die Eingabe ist mit `[(ngModel)]` verbunden.
+
+## Entstehung
+
+Erstellt im Mai 2026 als Übung. Im Dezember 2026 habe ich die Texte auf Deutsch geändert und das README neu geschrieben.
+
+## Starten
 
 ```bash
 npm install
 ng serve
 ```
 
-Danach erreichbar unter:
-http://localhost:4200
+Danach ist die App unter http://localhost:4200 erreichbar.
